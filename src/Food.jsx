@@ -1,5 +1,6 @@
 function Food(){
     const food1 = 'Computer Languages'
+    const food2 = 'banana'
 
 
         return(
